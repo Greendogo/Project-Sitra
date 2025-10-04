@@ -1,0 +1,8 @@
+[submodule "sitra-display"]
+	path = sitra-display
+	url = https://github.com/jolting/sitra-display.git
+	branch = main
+[submodule "mqtt-webrtc-bridge"]
+	path = mqtt-webrtc-bridge
+	url = https://github.com/Greendogo/mqtt-webrtc-bridge.git
+	branch = main
